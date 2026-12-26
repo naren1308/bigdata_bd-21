@@ -1,0 +1,12 @@
+{
+  "max_abs_change_2_vs_32": {
+    "LogisticRegression": 1.944833183387118e-13,
+    "LinearSVC": 5.551115123125783e-16,
+    "GBT_importance": 0.01220817922843765
+  },
+  "sample_sizes_2_8_and_overlap": [
+    232,
+    194,
+    1
+  ]
+}

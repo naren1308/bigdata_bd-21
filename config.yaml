@@ -1,0 +1,6 @@
+seed: 42
+rows: 20000
+features: 40
+partitions: [2, 8, 32]
+linear: {maxIter: 100, regParam: 0.01}
+gbt: {maxIter: 50, maxDepth: 5, stepSize: 0.1}

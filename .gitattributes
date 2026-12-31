@@ -1,0 +1,3 @@
+research/*.csv -text
+research/*.md -text
+research/*.html -text

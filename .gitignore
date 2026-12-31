@@ -9,3 +9,7 @@ results/
 .plots/
 *.progress
 env-study/
+research/handoff/
+research/PROGRESS.md
+research/progress.html
+research/*.zip

@@ -54,7 +54,7 @@ def check():
     assert (OUT/'REPORT.md').stat().st_size>3000
     assert (OUT/'cards.md').read_text(encoding='utf8').count('### Attack')==9
     assert (OUT/'cards.md').read_text(encoding='utf8').count('### Normal')==9
-    saved={item.as_posix():digest(item) for item in [*OUT.glob('*.csv'),*OUT.glob('*.png'),*OUT.glob('*.md')]}
+    saved={item.as_posix():digest(item) for item in [*OUT.glob('*.csv'),*OUT.glob('*.png'),*OUT.glob('*.md')] if item.name != 'PROGRESS.md'}
     (OUT/'SHA256.json').write_text(json.dumps(saved,indent=2))
     print('Release gate passed',len(saved),'files')
 if __name__=='__main__':check()

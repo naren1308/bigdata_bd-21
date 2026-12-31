@@ -4,3 +4,19 @@ features: 40
 partitions: [2, 8, 32]
 linear: {maxIter: 100, regParam: 0.01}
 gbt: {maxIter: 50, maxDepth: 5, stepSize: 0.1}
+study:
+  counts: [2, 4, 8]
+  backgrounds: [50, 100, 500, 1000]
+  repeats: 10
+  evaluation: 10000
+  clusters: 4  # Local pilot only
+mllib:
+  seeds: [42,43,44,45,46,47,48,49,50,51]
+  cic_extra: 16
+  top_k: [5,10]
+  min_selection: 0.6
+  matching: 0.7
+  pivot_search: [2,40]
+  fit_partitions: 2
+  fixed_background: 100
+  discovery_runs: 5

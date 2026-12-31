@@ -4,3 +4,8 @@ artifacts/
 __pycache__/
 spark-warehouse/
 *.log
+.deps/
+results/
+.plots/
+*.progress
+env-study/

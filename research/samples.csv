@@ -1,0 +1,4 @@
+dataset,fit,validation,evaluation,alerts,width,unique_vectors,seen_feature_vectors
+NSL-KDD,100778,25195,10000,5692,121,9989,231
+UNSW-NB15,140272,35069,10000,5506,192,8376,963
+CIC-IDS2017,1585216,396304,10000,1970,77,9773,1338

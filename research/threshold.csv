@@ -1,0 +1,481 @@
+dataset,model,stage,label,k,threshold,count,features
+cic,gbt,E3-16,0,5,0.4,5,Packet Length Mean | Destination Port | Average Packet Size | Bwd Packet Length Std | Max Packet Length
+cic,gbt,E3-16,0,5,0.6,4,Packet Length Mean | Destination Port | Average Packet Size | Bwd Packet Length Std
+cic,gbt,E3-16,0,5,0.8,3,Destination Port | Average Packet Size | Bwd Packet Length Std
+cic,gbt,E3-16,0,5,1.0,2,Destination Port | Average Packet Size
+cic,gbt,E3-16,0,10,0.4,10,Packet Length Mean | Destination Port | Average Packet Size | Bwd Packet Length Std | Bwd Header Length | Max Packet Length | Total Length of Fwd Packets | Init_Win_bytes_backward | Init_Win_bytes_forward | Bwd Packet Length Mean
+cic,gbt,E3-16,0,10,0.6,10,Packet Length Mean | Destination Port | Average Packet Size | Bwd Packet Length Std | Bwd Header Length | Max Packet Length | Total Length of Fwd Packets | Init_Win_bytes_backward | Init_Win_bytes_forward | Bwd Packet Length Mean
+cic,gbt,E3-16,0,10,0.8,8,Destination Port | Average Packet Size | Bwd Packet Length Std | Bwd Header Length | Max Packet Length | Total Length of Fwd Packets | Init_Win_bytes_backward | Init_Win_bytes_forward
+cic,gbt,E3-16,0,10,1.0,3,Destination Port | Average Packet Size | Bwd Header Length
+cic,gbt,E3-16,1,5,0.4,5,Destination Port | Bwd Packet Length Std | Average Packet Size | Packet Length Mean | Init_Win_bytes_backward
+cic,gbt,E3-16,1,5,0.6,4,Destination Port | Bwd Packet Length Std | Average Packet Size | Packet Length Mean
+cic,gbt,E3-16,1,5,0.8,3,Destination Port | Bwd Packet Length Std | Average Packet Size
+cic,gbt,E3-16,1,5,1.0,2,Destination Port | Average Packet Size
+cic,gbt,E3-16,1,10,0.4,10,Bwd Packet Length Std | Destination Port | Average Packet Size | Bwd Header Length | Init_Win_bytes_backward | Packet Length Mean | Packet Length Std | Total Length of Bwd Packets | Max Packet Length | Init_Win_bytes_forward
+cic,gbt,E3-16,1,10,0.6,9,Bwd Packet Length Std | Destination Port | Average Packet Size | Bwd Header Length | Init_Win_bytes_backward | Packet Length Mean | Packet Length Std | Total Length of Bwd Packets | Max Packet Length
+cic,gbt,E3-16,1,10,0.8,7,Bwd Packet Length Std | Destination Port | Average Packet Size | Bwd Header Length | Init_Win_bytes_backward | Packet Length Std | Max Packet Length
+cic,gbt,E3-16,1,10,1.0,5,Bwd Packet Length Std | Destination Port | Average Packet Size | Bwd Header Length | Init_Win_bytes_backward
+cic,gbt,E3-2,0,5,0.4,5,Packet Length Mean | Destination Port | Average Packet Size | Init_Win_bytes_backward | Bwd Packet Length Std
+cic,gbt,E3-2,0,5,0.6,5,Packet Length Mean | Destination Port | Average Packet Size | Init_Win_bytes_backward | Bwd Packet Length Std
+cic,gbt,E3-2,0,5,0.8,4,Packet Length Mean | Destination Port | Average Packet Size | Init_Win_bytes_backward
+cic,gbt,E3-2,0,5,1.0,3,Packet Length Mean | Destination Port | Average Packet Size
+cic,gbt,E3-2,0,10,0.4,10,Packet Length Mean | Destination Port | Average Packet Size | Bwd Packet Length Std | Init_Win_bytes_backward | Bwd Header Length | Max Packet Length | Init_Win_bytes_forward | URG Flag Count | Total Length of Fwd Packets
+cic,gbt,E3-2,0,10,0.6,10,Packet Length Mean | Destination Port | Average Packet Size | Bwd Packet Length Std | Init_Win_bytes_backward | Bwd Header Length | Max Packet Length | Init_Win_bytes_forward | URG Flag Count | Total Length of Fwd Packets
+cic,gbt,E3-2,0,10,0.8,9,Packet Length Mean | Destination Port | Average Packet Size | Bwd Packet Length Std | Init_Win_bytes_backward | Bwd Header Length | Max Packet Length | Init_Win_bytes_forward | URG Flag Count
+cic,gbt,E3-2,0,10,1.0,7,Packet Length Mean | Destination Port | Average Packet Size | Bwd Packet Length Std | Init_Win_bytes_backward | Bwd Header Length | Init_Win_bytes_forward
+cic,gbt,E3-2,1,5,0.4,5,Bwd Packet Length Std | Init_Win_bytes_backward | Average Packet Size | Destination Port | Packet Length Mean
+cic,gbt,E3-2,1,5,0.6,5,Bwd Packet Length Std | Init_Win_bytes_backward | Average Packet Size | Destination Port | Packet Length Mean
+cic,gbt,E3-2,1,5,0.8,5,Bwd Packet Length Std | Init_Win_bytes_backward | Average Packet Size | Destination Port | Packet Length Mean
+cic,gbt,E3-2,1,5,1.0,4,Bwd Packet Length Std | Init_Win_bytes_backward | Average Packet Size | Destination Port
+cic,gbt,E3-2,1,10,0.4,10,Bwd Packet Length Std | Init_Win_bytes_backward | Average Packet Size | Destination Port | Packet Length Mean | Bwd Header Length | Packet Length Std | Max Packet Length | Fwd Packet Length Std | Total Length of Bwd Packets
+cic,gbt,E3-2,1,10,0.6,9,Bwd Packet Length Std | Init_Win_bytes_backward | Average Packet Size | Destination Port | Packet Length Mean | Bwd Header Length | Packet Length Std | Max Packet Length | Fwd Packet Length Std
+cic,gbt,E3-2,1,10,0.8,8,Bwd Packet Length Std | Init_Win_bytes_backward | Average Packet Size | Destination Port | Packet Length Mean | Bwd Header Length | Packet Length Std | Max Packet Length
+cic,gbt,E3-2,1,10,1.0,7,Bwd Packet Length Std | Init_Win_bytes_backward | Average Packet Size | Destination Port | Packet Length Mean | Bwd Header Length | Packet Length Std
+cic,gbt,E3-4,0,5,0.4,5,Packet Length Mean | Destination Port | Average Packet Size | Bwd Packet Length Std | Init_Win_bytes_backward
+cic,gbt,E3-4,0,5,0.6,5,Packet Length Mean | Destination Port | Average Packet Size | Bwd Packet Length Std | Init_Win_bytes_backward
+cic,gbt,E3-4,0,5,0.8,5,Packet Length Mean | Destination Port | Average Packet Size | Bwd Packet Length Std | Init_Win_bytes_backward
+cic,gbt,E3-4,0,5,1.0,2,Destination Port | Average Packet Size
+cic,gbt,E3-4,0,10,0.4,10,Packet Length Mean | Destination Port | Average Packet Size | Init_Win_bytes_backward | Bwd Header Length | Bwd Packet Length Std | Max Packet Length | Init_Win_bytes_forward | Bwd Packet Length Mean | URG Flag Count
+cic,gbt,E3-4,0,10,0.6,10,Packet Length Mean | Destination Port | Average Packet Size | Init_Win_bytes_backward | Bwd Header Length | Bwd Packet Length Std | Max Packet Length | Init_Win_bytes_forward | Bwd Packet Length Mean | URG Flag Count
+cic,gbt,E3-4,0,10,0.8,8,Packet Length Mean | Destination Port | Average Packet Size | Init_Win_bytes_backward | Bwd Header Length | Bwd Packet Length Std | Max Packet Length | Init_Win_bytes_forward
+cic,gbt,E3-4,0,10,1.0,5,Destination Port | Average Packet Size | Init_Win_bytes_backward | Bwd Header Length | Init_Win_bytes_forward
+cic,gbt,E3-4,1,5,0.4,5,Destination Port | Bwd Packet Length Std | Average Packet Size | Init_Win_bytes_backward | Packet Length Mean
+cic,gbt,E3-4,1,5,0.6,5,Destination Port | Bwd Packet Length Std | Average Packet Size | Init_Win_bytes_backward | Packet Length Mean
+cic,gbt,E3-4,1,5,0.8,5,Destination Port | Bwd Packet Length Std | Average Packet Size | Init_Win_bytes_backward | Packet Length Mean
+cic,gbt,E3-4,1,5,1.0,2,Destination Port | Average Packet Size
+cic,gbt,E3-4,1,10,0.4,10,Destination Port | Bwd Packet Length Std | Init_Win_bytes_backward | Average Packet Size | Packet Length Mean | Bwd Header Length | Packet Length Std | Bwd Packet Length Mean | Max Packet Length | Init_Win_bytes_forward
+cic,gbt,E3-4,1,10,0.6,10,Destination Port | Bwd Packet Length Std | Init_Win_bytes_backward | Average Packet Size | Packet Length Mean | Bwd Header Length | Packet Length Std | Bwd Packet Length Mean | Max Packet Length | Init_Win_bytes_forward
+cic,gbt,E3-4,1,10,0.8,9,Destination Port | Bwd Packet Length Std | Init_Win_bytes_backward | Average Packet Size | Packet Length Mean | Bwd Header Length | Packet Length Std | Bwd Packet Length Mean | Max Packet Length
+cic,gbt,E3-4,1,10,1.0,6,Destination Port | Bwd Packet Length Std | Init_Win_bytes_backward | Average Packet Size | Bwd Header Length | Bwd Packet Length Mean
+cic,gbt,E3-8,0,5,0.4,5,Packet Length Mean | Destination Port | Average Packet Size | Bwd Packet Length Std | Max Packet Length
+cic,gbt,E3-8,0,5,0.6,5,Packet Length Mean | Destination Port | Average Packet Size | Bwd Packet Length Std | Max Packet Length
+cic,gbt,E3-8,0,5,0.8,3,Packet Length Mean | Destination Port | Average Packet Size
+cic,gbt,E3-8,0,5,1.0,2,Destination Port | Average Packet Size
+cic,gbt,E3-8,0,10,0.4,10,Packet Length Mean | Destination Port | Average Packet Size | Bwd Header Length | Bwd Packet Length Std | Max Packet Length | Init_Win_bytes_backward | Total Length of Fwd Packets | Init_Win_bytes_forward | Bwd Packet Length Mean
+cic,gbt,E3-8,0,10,0.6,10,Packet Length Mean | Destination Port | Average Packet Size | Bwd Header Length | Bwd Packet Length Std | Max Packet Length | Init_Win_bytes_backward | Total Length of Fwd Packets | Init_Win_bytes_forward | Bwd Packet Length Mean
+cic,gbt,E3-8,0,10,0.8,9,Packet Length Mean | Destination Port | Average Packet Size | Bwd Header Length | Bwd Packet Length Std | Max Packet Length | Init_Win_bytes_backward | Total Length of Fwd Packets | Init_Win_bytes_forward
+cic,gbt,E3-8,0,10,1.0,3,Destination Port | Average Packet Size | Bwd Header Length
+cic,gbt,E3-8,1,5,0.4,5,Destination Port | Average Packet Size | Init_Win_bytes_backward | Bwd Packet Length Std | Packet Length Mean
+cic,gbt,E3-8,1,5,0.6,5,Destination Port | Average Packet Size | Init_Win_bytes_backward | Bwd Packet Length Std | Packet Length Mean
+cic,gbt,E3-8,1,5,0.8,3,Destination Port | Average Packet Size | Init_Win_bytes_backward
+cic,gbt,E3-8,1,5,1.0,2,Destination Port | Average Packet Size
+cic,gbt,E3-8,1,10,0.4,10,Bwd Packet Length Std | Destination Port | Init_Win_bytes_backward | Average Packet Size | Packet Length Mean | Bwd Header Length | Max Packet Length | Packet Length Std | Bwd Packet Length Mean | Init_Win_bytes_forward
+cic,gbt,E3-8,1,10,0.6,9,Bwd Packet Length Std | Destination Port | Init_Win_bytes_backward | Average Packet Size | Packet Length Mean | Bwd Header Length | Max Packet Length | Packet Length Std | Bwd Packet Length Mean
+cic,gbt,E3-8,1,10,0.8,8,Bwd Packet Length Std | Destination Port | Init_Win_bytes_backward | Average Packet Size | Packet Length Mean | Bwd Header Length | Max Packet Length | Packet Length Std
+cic,gbt,E3-8,1,10,1.0,5,Bwd Packet Length Std | Destination Port | Init_Win_bytes_backward | Average Packet Size | Bwd Header Length
+cic,lr,E3-16,0,5,0.4,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-16,0,5,0.6,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-16,0,5,0.8,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-16,0,5,1.0,4,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min
+cic,lr,E3-16,0,10,0.4,10,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio | Fwd Packet Length Std
+cic,lr,E3-16,0,10,0.6,9,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio
+cic,lr,E3-16,0,10,0.8,9,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio
+cic,lr,E3-16,0,10,1.0,8,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max
+cic,lr,E3-16,1,5,0.4,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-16,1,5,0.6,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-16,1,5,0.8,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-16,1,5,1.0,4,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count
+cic,lr,E3-16,1,10,0.4,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd IAT Total | Bwd Packet Length Std | Flow IAT Std
+cic,lr,E3-16,1,10,0.6,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd IAT Total | Bwd Packet Length Std | Flow IAT Std
+cic,lr,E3-16,1,10,0.8,8,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd IAT Total
+cic,lr,E3-16,1,10,1.0,7,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration
+cic,lr,E3-2,0,5,0.4,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-2,0,5,0.6,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-2,0,5,0.8,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-2,0,5,1.0,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-2,0,10,0.4,10,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio | Packet Length Variance
+cic,lr,E3-2,0,10,0.6,10,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio | Packet Length Variance
+cic,lr,E3-2,0,10,0.8,10,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio | Packet Length Variance
+cic,lr,E3-2,0,10,1.0,10,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio | Packet Length Variance
+cic,lr,E3-2,1,5,0.4,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-2,1,5,0.6,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-2,1,5,0.8,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-2,1,5,1.0,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-2,1,10,0.4,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd Packet Length Std | Bwd IAT Total | Idle Mean
+cic,lr,E3-2,1,10,0.6,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd Packet Length Std | Bwd IAT Total | Idle Mean
+cic,lr,E3-2,1,10,0.8,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd Packet Length Std | Bwd IAT Total | Idle Mean
+cic,lr,E3-2,1,10,1.0,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd Packet Length Std | Bwd IAT Total | Idle Mean
+cic,lr,E3-4,0,5,0.4,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-4,0,5,0.6,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-4,0,5,0.8,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-4,0,5,1.0,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-4,0,10,0.4,10,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio | Packet Length Variance
+cic,lr,E3-4,0,10,0.6,10,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio | Packet Length Variance
+cic,lr,E3-4,0,10,0.8,9,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio
+cic,lr,E3-4,0,10,1.0,9,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio
+cic,lr,E3-4,1,5,0.4,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-4,1,5,0.6,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-4,1,5,0.8,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-4,1,5,1.0,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-4,1,10,0.4,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd Packet Length Std | Bwd IAT Total | Idle Mean
+cic,lr,E3-4,1,10,0.6,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd Packet Length Std | Bwd IAT Total | Idle Mean
+cic,lr,E3-4,1,10,0.8,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd Packet Length Std | Bwd IAT Total | Idle Mean
+cic,lr,E3-4,1,10,1.0,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd Packet Length Std | Bwd IAT Total | Idle Mean
+cic,lr,E3-8,0,5,0.4,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-8,0,5,0.6,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-8,0,5,0.8,5,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count
+cic,lr,E3-8,0,5,1.0,4,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min
+cic,lr,E3-8,0,10,0.4,10,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio | Packet Length Variance
+cic,lr,E3-8,0,10,0.6,9,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio
+cic,lr,E3-8,0,10,0.8,9,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio
+cic,lr,E3-8,0,10,1.0,8,Min Packet Length | PSH Flag Count | ACK Flag Count | Bwd Packet Length Min | URG Flag Count | Destination Port | Bwd IAT Total | Fwd Packet Length Max
+cic,lr,E3-8,1,5,0.4,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-8,1,5,0.6,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-8,1,5,0.8,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length
+cic,lr,E3-8,1,5,1.0,4,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count
+cic,lr,E3-8,1,10,0.4,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd Packet Length Std | Bwd IAT Total | Idle Mean
+cic,lr,E3-8,1,10,0.6,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd Packet Length Std | Bwd IAT Total | Idle Mean
+cic,lr,E3-8,1,10,0.8,9,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd Packet Length Std | Bwd IAT Total
+cic,lr,E3-8,1,10,1.0,8,Packet Length Variance | PSH Flag Count | Fwd IAT Std | ACK Flag Count | Min Packet Length | Idle Max | Flow Duration | Bwd Packet Length Std
+cic,svm,E3-16,0,5,0.4,5,Min Packet Length | URG Flag Count | PSH Flag Count | Packet Length Variance | Fwd Packet Length Max
+cic,svm,E3-16,0,5,0.6,4,Min Packet Length | URG Flag Count | PSH Flag Count | Packet Length Variance
+cic,svm,E3-16,0,5,0.8,4,Min Packet Length | URG Flag Count | PSH Flag Count | Packet Length Variance
+cic,svm,E3-16,0,5,1.0,2,Min Packet Length | PSH Flag Count
+cic,svm,E3-16,0,10,0.4,10,URG Flag Count | Min Packet Length | PSH Flag Count | Fwd Packet Length Max | Destination Port | Bwd IAT Total | Packet Length Variance | Down/Up Ratio | Fwd Packet Length Std | Flow Duration
+cic,svm,E3-16,0,10,0.6,10,URG Flag Count | Min Packet Length | PSH Flag Count | Fwd Packet Length Max | Destination Port | Bwd IAT Total | Packet Length Variance | Down/Up Ratio | Fwd Packet Length Std | Flow Duration
+cic,svm,E3-16,0,10,0.8,10,URG Flag Count | Min Packet Length | PSH Flag Count | Fwd Packet Length Max | Destination Port | Bwd IAT Total | Packet Length Variance | Down/Up Ratio | Fwd Packet Length Std | Flow Duration
+cic,svm,E3-16,0,10,1.0,6,URG Flag Count | Min Packet Length | PSH Flag Count | Fwd Packet Length Max | Destination Port | Bwd IAT Total
+cic,svm,E3-16,1,5,0.4,5,Packet Length Variance | PSH Flag Count | Fwd IAT Std | Bwd Packet Length Mean | Avg Bwd Segment Size
+cic,svm,E3-16,1,5,0.6,4,Packet Length Variance | PSH Flag Count | Fwd IAT Std | Bwd Packet Length Mean
+cic,svm,E3-16,1,5,0.8,4,Packet Length Variance | PSH Flag Count | Fwd IAT Std | Bwd Packet Length Mean
+cic,svm,E3-16,1,5,1.0,2,Packet Length Variance | PSH Flag Count
+cic,svm,E3-16,1,10,0.4,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | URG Flag Count | Bwd Packet Length Mean | Avg Bwd Segment Size | Idle Max | Min Packet Length | Flow Duration | Bwd IAT Total
+cic,svm,E3-16,1,10,0.6,9,Packet Length Variance | PSH Flag Count | Fwd IAT Std | URG Flag Count | Bwd Packet Length Mean | Avg Bwd Segment Size | Idle Max | Min Packet Length | Flow Duration
+cic,svm,E3-16,1,10,0.8,9,Packet Length Variance | PSH Flag Count | Fwd IAT Std | URG Flag Count | Bwd Packet Length Mean | Avg Bwd Segment Size | Idle Max | Min Packet Length | Flow Duration
+cic,svm,E3-16,1,10,1.0,4,Packet Length Variance | PSH Flag Count | Fwd IAT Std | URG Flag Count
+cic,svm,E3-2,0,5,0.4,5,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance | Bwd IAT Total
+cic,svm,E3-2,0,5,0.6,5,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance | Bwd IAT Total
+cic,svm,E3-2,0,5,0.8,4,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance
+cic,svm,E3-2,0,5,1.0,4,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance
+cic,svm,E3-2,0,10,0.4,10,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio | Destination Port | Fwd Packet Length Std | Flow Duration
+cic,svm,E3-2,0,10,0.6,10,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio | Destination Port | Fwd Packet Length Std | Flow Duration
+cic,svm,E3-2,0,10,0.8,10,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio | Destination Port | Fwd Packet Length Std | Flow Duration
+cic,svm,E3-2,0,10,1.0,9,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance | Bwd IAT Total | Fwd Packet Length Max | Down/Up Ratio | Destination Port | Fwd Packet Length Std
+cic,svm,E3-2,1,5,0.4,5,Packet Length Variance | PSH Flag Count | Bwd Packet Length Mean | Fwd IAT Std | Avg Bwd Segment Size
+cic,svm,E3-2,1,5,0.6,5,Packet Length Variance | PSH Flag Count | Bwd Packet Length Mean | Fwd IAT Std | Avg Bwd Segment Size
+cic,svm,E3-2,1,5,0.8,4,Packet Length Variance | PSH Flag Count | Bwd Packet Length Mean | Fwd IAT Std
+cic,svm,E3-2,1,5,1.0,3,Packet Length Variance | PSH Flag Count | Bwd Packet Length Mean
+cic,svm,E3-2,1,10,0.4,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | Bwd Packet Length Mean | Avg Bwd Segment Size | Idle Max | URG Flag Count | Idle Mean | Flow Duration | Min Packet Length
+cic,svm,E3-2,1,10,0.6,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | Bwd Packet Length Mean | Avg Bwd Segment Size | Idle Max | URG Flag Count | Idle Mean | Flow Duration | Min Packet Length
+cic,svm,E3-2,1,10,0.8,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | Bwd Packet Length Mean | Avg Bwd Segment Size | Idle Max | URG Flag Count | Idle Mean | Flow Duration | Min Packet Length
+cic,svm,E3-2,1,10,1.0,8,Packet Length Variance | PSH Flag Count | Fwd IAT Std | Bwd Packet Length Mean | Avg Bwd Segment Size | Idle Max | URG Flag Count | Idle Mean
+cic,svm,E3-4,0,5,0.4,5,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance | Fwd Packet Length Max
+cic,svm,E3-4,0,5,0.6,5,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance | Fwd Packet Length Max
+cic,svm,E3-4,0,5,0.8,4,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance
+cic,svm,E3-4,0,5,1.0,4,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance
+cic,svm,E3-4,0,10,0.4,10,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance | Fwd Packet Length Max | Bwd IAT Total | Down/Up Ratio | Destination Port | Fwd Packet Length Std | Flow Duration
+cic,svm,E3-4,0,10,0.6,10,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance | Fwd Packet Length Max | Bwd IAT Total | Down/Up Ratio | Destination Port | Fwd Packet Length Std | Flow Duration
+cic,svm,E3-4,0,10,0.8,10,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance | Fwd Packet Length Max | Bwd IAT Total | Down/Up Ratio | Destination Port | Fwd Packet Length Std | Flow Duration
+cic,svm,E3-4,0,10,1.0,10,URG Flag Count | Min Packet Length | PSH Flag Count | Packet Length Variance | Fwd Packet Length Max | Bwd IAT Total | Down/Up Ratio | Destination Port | Fwd Packet Length Std | Flow Duration
+cic,svm,E3-4,1,5,0.4,5,Packet Length Variance | PSH Flag Count | Bwd Packet Length Mean | Idle Max | Avg Bwd Segment Size
+cic,svm,E3-4,1,5,0.6,5,Packet Length Variance | PSH Flag Count | Bwd Packet Length Mean | Idle Max | Avg Bwd Segment Size
+cic,svm,E3-4,1,5,0.8,4,Packet Length Variance | PSH Flag Count | Bwd Packet Length Mean | Idle Max
+cic,svm,E3-4,1,5,1.0,3,Packet Length Variance | PSH Flag Count | Bwd Packet Length Mean
+cic,svm,E3-4,1,10,0.4,10,Packet Length Variance | PSH Flag Count | Idle Max | Bwd Packet Length Mean | Avg Bwd Segment Size | Fwd IAT Std | URG Flag Count | Idle Mean | Min Packet Length | Flow Duration
+cic,svm,E3-4,1,10,0.6,10,Packet Length Variance | PSH Flag Count | Idle Max | Bwd Packet Length Mean | Avg Bwd Segment Size | Fwd IAT Std | URG Flag Count | Idle Mean | Min Packet Length | Flow Duration
+cic,svm,E3-4,1,10,0.8,10,Packet Length Variance | PSH Flag Count | Idle Max | Bwd Packet Length Mean | Avg Bwd Segment Size | Fwd IAT Std | URG Flag Count | Idle Mean | Min Packet Length | Flow Duration
+cic,svm,E3-4,1,10,1.0,9,Packet Length Variance | PSH Flag Count | Idle Max | Bwd Packet Length Mean | Avg Bwd Segment Size | Fwd IAT Std | URG Flag Count | Idle Mean | Min Packet Length
+cic,svm,E3-8,0,5,0.4,5,Min Packet Length | URG Flag Count | PSH Flag Count | Packet Length Variance | Fwd Packet Length Max
+cic,svm,E3-8,0,5,0.6,4,Min Packet Length | URG Flag Count | PSH Flag Count | Packet Length Variance
+cic,svm,E3-8,0,5,0.8,4,Min Packet Length | URG Flag Count | PSH Flag Count | Packet Length Variance
+cic,svm,E3-8,0,5,1.0,2,Min Packet Length | PSH Flag Count
+cic,svm,E3-8,0,10,0.4,10,URG Flag Count | Min Packet Length | PSH Flag Count | Fwd Packet Length Max | Bwd IAT Total | Destination Port | Packet Length Variance | Down/Up Ratio | Fwd Packet Length Std | Flow Duration
+cic,svm,E3-8,0,10,0.6,10,URG Flag Count | Min Packet Length | PSH Flag Count | Fwd Packet Length Max | Bwd IAT Total | Destination Port | Packet Length Variance | Down/Up Ratio | Fwd Packet Length Std | Flow Duration
+cic,svm,E3-8,0,10,0.8,9,URG Flag Count | Min Packet Length | PSH Flag Count | Fwd Packet Length Max | Bwd IAT Total | Destination Port | Packet Length Variance | Down/Up Ratio | Fwd Packet Length Std
+cic,svm,E3-8,0,10,1.0,6,URG Flag Count | Min Packet Length | PSH Flag Count | Fwd Packet Length Max | Bwd IAT Total | Destination Port
+cic,svm,E3-8,1,5,0.4,5,Packet Length Variance | PSH Flag Count | Bwd Packet Length Mean | Avg Bwd Segment Size | Fwd IAT Std
+cic,svm,E3-8,1,5,0.6,5,Packet Length Variance | PSH Flag Count | Bwd Packet Length Mean | Avg Bwd Segment Size | Fwd IAT Std
+cic,svm,E3-8,1,5,0.8,4,Packet Length Variance | PSH Flag Count | Bwd Packet Length Mean | Avg Bwd Segment Size
+cic,svm,E3-8,1,5,1.0,2,Packet Length Variance | PSH Flag Count
+cic,svm,E3-8,1,10,0.4,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | Min Packet Length | Bwd Packet Length Mean | Avg Bwd Segment Size | Idle Max | Flow Duration | URG Flag Count | Idle Mean
+cic,svm,E3-8,1,10,0.6,10,Packet Length Variance | PSH Flag Count | Fwd IAT Std | Min Packet Length | Bwd Packet Length Mean | Avg Bwd Segment Size | Idle Max | Flow Duration | URG Flag Count | Idle Mean
+cic,svm,E3-8,1,10,0.8,9,Packet Length Variance | PSH Flag Count | Fwd IAT Std | Min Packet Length | Bwd Packet Length Mean | Avg Bwd Segment Size | Idle Max | Flow Duration | URG Flag Count
+cic,svm,E3-8,1,10,1.0,4,Packet Length Variance | PSH Flag Count | Fwd IAT Std | Min Packet Length
+nsl,gbt,E3-2,0,5,0.4,5,x4 | x5 | service | x22 | x33
+nsl,gbt,E3-2,0,5,0.6,5,x4 | x5 | service | x22 | x33
+nsl,gbt,E3-2,0,5,0.8,5,x4 | x5 | service | x22 | x33
+nsl,gbt,E3-2,0,5,1.0,4,x4 | x5 | service | x22
+nsl,gbt,E3-2,0,10,0.4,10,x4 | x5 | service | x22 | x33 | x9 | x38 | x35 | x39 | x11
+nsl,gbt,E3-2,0,10,0.6,9,x4 | x5 | service | x22 | x33 | x9 | x38 | x35 | x39
+nsl,gbt,E3-2,0,10,0.8,9,x4 | x5 | service | x22 | x33 | x9 | x38 | x35 | x39
+nsl,gbt,E3-2,0,10,1.0,9,x4 | x5 | service | x22 | x33 | x9 | x38 | x35 | x39
+nsl,gbt,E3-2,1,5,0.4,5,x4 | service | x5 | x22 | x39
+nsl,gbt,E3-2,1,5,0.6,5,x4 | service | x5 | x22 | x39
+nsl,gbt,E3-2,1,5,0.8,4,x4 | service | x5 | x22
+nsl,gbt,E3-2,1,5,1.0,4,x4 | service | x5 | x22
+nsl,gbt,E3-2,1,10,0.4,10,x4 | service | x5 | x22 | x39 | x33 | x35 | x9 | x38 | x11
+nsl,gbt,E3-2,1,10,0.6,9,x4 | service | x5 | x22 | x39 | x33 | x35 | x9 | x38
+nsl,gbt,E3-2,1,10,0.8,8,x4 | service | x5 | x22 | x39 | x33 | x35 | x9
+nsl,gbt,E3-2,1,10,1.0,8,x4 | service | x5 | x22 | x39 | x33 | x35 | x9
+nsl,gbt,E3-4,0,5,0.4,5,x4 | x5 | service | x22 | x33
+nsl,gbt,E3-4,0,5,0.6,5,x4 | x5 | service | x22 | x33
+nsl,gbt,E3-4,0,5,0.8,5,x4 | x5 | service | x22 | x33
+nsl,gbt,E3-4,0,5,1.0,4,x4 | x5 | service | x22
+nsl,gbt,E3-4,0,10,0.4,10,x4 | x5 | service | x22 | x33 | x9 | x38 | x35 | x39 | x11
+nsl,gbt,E3-4,0,10,0.6,10,x4 | x5 | service | x22 | x33 | x9 | x38 | x35 | x39 | x11
+nsl,gbt,E3-4,0,10,0.8,9,x4 | x5 | service | x22 | x33 | x9 | x38 | x35 | x39
+nsl,gbt,E3-4,0,10,1.0,9,x4 | x5 | service | x22 | x33 | x9 | x38 | x35 | x39
+nsl,gbt,E3-4,1,5,0.4,5,x4 | service | x5 | x22 | x39
+nsl,gbt,E3-4,1,5,0.6,5,x4 | service | x5 | x22 | x39
+nsl,gbt,E3-4,1,5,0.8,4,x4 | service | x5 | x22
+nsl,gbt,E3-4,1,5,1.0,4,x4 | service | x5 | x22
+nsl,gbt,E3-4,1,10,0.4,10,x4 | service | x5 | x22 | x39 | x33 | x9 | x35 | x26 | x11
+nsl,gbt,E3-4,1,10,0.6,10,x4 | service | x5 | x22 | x39 | x33 | x9 | x35 | x26 | x11
+nsl,gbt,E3-4,1,10,0.8,8,x4 | service | x5 | x22 | x39 | x33 | x9 | x35
+nsl,gbt,E3-4,1,10,1.0,8,x4 | service | x5 | x22 | x39 | x33 | x9 | x35
+nsl,gbt,E3-8,0,5,0.4,5,x4 | x5 | service | x22 | x39
+nsl,gbt,E3-8,0,5,0.6,5,x4 | x5 | service | x22 | x39
+nsl,gbt,E3-8,0,5,0.8,4,x4 | x5 | service | x22
+nsl,gbt,E3-8,0,5,1.0,4,x4 | x5 | service | x22
+nsl,gbt,E3-8,0,10,0.4,10,x4 | x5 | service | x22 | x33 | x39 | x9 | x35 | x38 | x11
+nsl,gbt,E3-8,0,10,0.6,10,x4 | x5 | service | x22 | x33 | x39 | x9 | x35 | x38 | x11
+nsl,gbt,E3-8,0,10,0.8,9,x4 | x5 | service | x22 | x33 | x39 | x9 | x35 | x38
+nsl,gbt,E3-8,0,10,1.0,7,x4 | x5 | service | x22 | x33 | x9 | x35
+nsl,gbt,E3-8,1,5,0.4,5,x4 | x5 | service | x39 | x22
+nsl,gbt,E3-8,1,5,0.6,5,x4 | x5 | service | x39 | x22
+nsl,gbt,E3-8,1,5,0.8,5,x4 | x5 | service | x39 | x22
+nsl,gbt,E3-8,1,5,1.0,3,x4 | x5 | service
+nsl,gbt,E3-8,1,10,0.4,10,x4 | x5 | service | x39 | x22 | x33 | x35 | x9 | x38 | x11
+nsl,gbt,E3-8,1,10,0.6,9,x4 | x5 | service | x39 | x22 | x33 | x35 | x9 | x38
+nsl,gbt,E3-8,1,10,0.8,8,x4 | x5 | service | x39 | x22 | x33 | x35 | x9
+nsl,gbt,E3-8,1,10,1.0,7,x4 | x5 | service | x39 | x22 | x33 | x35
+nsl,lr,E3-2,0,5,0.4,5,x32 | service | flag | x28 | x22
+nsl,lr,E3-2,0,5,0.6,5,x32 | service | flag | x28 | x22
+nsl,lr,E3-2,0,5,0.8,5,x32 | service | flag | x28 | x22
+nsl,lr,E3-2,0,5,1.0,5,x32 | service | flag | x28 | x22
+nsl,lr,E3-2,0,10,0.4,10,x32 | service | flag | x28 | x22 | x35 | x31 | x25 | x24 | x38
+nsl,lr,E3-2,0,10,0.6,10,x32 | service | flag | x28 | x22 | x35 | x31 | x25 | x24 | x38
+nsl,lr,E3-2,0,10,0.8,10,x32 | service | flag | x28 | x22 | x35 | x31 | x25 | x24 | x38
+nsl,lr,E3-2,0,10,1.0,10,x32 | service | flag | x28 | x22 | x35 | x31 | x25 | x24 | x38
+nsl,lr,E3-2,1,5,0.4,5,service | x22 | x32 | x28 | flag
+nsl,lr,E3-2,1,5,0.6,5,service | x22 | x32 | x28 | flag
+nsl,lr,E3-2,1,5,0.8,5,service | x22 | x32 | x28 | flag
+nsl,lr,E3-2,1,5,1.0,5,service | x22 | x32 | x28 | flag
+nsl,lr,E3-2,1,10,0.4,10,service | x22 | x32 | x28 | flag | x35 | x39 | x25 | x38 | x24
+nsl,lr,E3-2,1,10,0.6,10,service | x22 | x32 | x28 | flag | x35 | x39 | x25 | x38 | x24
+nsl,lr,E3-2,1,10,0.8,10,service | x22 | x32 | x28 | flag | x35 | x39 | x25 | x38 | x24
+nsl,lr,E3-2,1,10,1.0,10,service | x22 | x32 | x28 | flag | x35 | x39 | x25 | x38 | x24
+nsl,lr,E3-4,0,5,0.4,5,x32 | service | flag | x28 | x22
+nsl,lr,E3-4,0,5,0.6,5,x32 | service | flag | x28 | x22
+nsl,lr,E3-4,0,5,0.8,5,x32 | service | flag | x28 | x22
+nsl,lr,E3-4,0,5,1.0,5,x32 | service | flag | x28 | x22
+nsl,lr,E3-4,0,10,0.4,10,x32 | service | flag | x28 | x22 | x35 | x31 | x25 | x38 | x24
+nsl,lr,E3-4,0,10,0.6,10,x32 | service | flag | x28 | x22 | x35 | x31 | x25 | x38 | x24
+nsl,lr,E3-4,0,10,0.8,10,x32 | service | flag | x28 | x22 | x35 | x31 | x25 | x38 | x24
+nsl,lr,E3-4,0,10,1.0,10,x32 | service | flag | x28 | x22 | x35 | x31 | x25 | x38 | x24
+nsl,lr,E3-4,1,5,0.4,5,service | x22 | x32 | x28 | flag
+nsl,lr,E3-4,1,5,0.6,5,service | x22 | x32 | x28 | flag
+nsl,lr,E3-4,1,5,0.8,5,service | x22 | x32 | x28 | flag
+nsl,lr,E3-4,1,5,1.0,5,service | x22 | x32 | x28 | flag
+nsl,lr,E3-4,1,10,0.4,10,service | x22 | x32 | x28 | flag | x35 | x39 | x25 | x24 | x38
+nsl,lr,E3-4,1,10,0.6,10,service | x22 | x32 | x28 | flag | x35 | x39 | x25 | x24 | x38
+nsl,lr,E3-4,1,10,0.8,10,service | x22 | x32 | x28 | flag | x35 | x39 | x25 | x24 | x38
+nsl,lr,E3-4,1,10,1.0,9,service | x22 | x32 | x28 | flag | x35 | x39 | x25 | x24
+nsl,lr,E3-8,0,5,0.4,5,x32 | service | flag | x28 | x22
+nsl,lr,E3-8,0,5,0.6,5,x32 | service | flag | x28 | x22
+nsl,lr,E3-8,0,5,0.8,5,x32 | service | flag | x28 | x22
+nsl,lr,E3-8,0,5,1.0,5,x32 | service | flag | x28 | x22
+nsl,lr,E3-8,0,10,0.4,10,x32 | service | flag | x28 | x22 | x35 | x31 | x25 | x24 | x38
+nsl,lr,E3-8,0,10,0.6,10,x32 | service | flag | x28 | x22 | x35 | x31 | x25 | x24 | x38
+nsl,lr,E3-8,0,10,0.8,10,x32 | service | flag | x28 | x22 | x35 | x31 | x25 | x24 | x38
+nsl,lr,E3-8,0,10,1.0,10,x32 | service | flag | x28 | x22 | x35 | x31 | x25 | x24 | x38
+nsl,lr,E3-8,1,5,0.4,5,service | x22 | x28 | x32 | flag
+nsl,lr,E3-8,1,5,0.6,5,service | x22 | x28 | x32 | flag
+nsl,lr,E3-8,1,5,0.8,5,service | x22 | x28 | x32 | flag
+nsl,lr,E3-8,1,5,1.0,5,service | x22 | x28 | x32 | flag
+nsl,lr,E3-8,1,10,0.4,10,service | x22 | x28 | x32 | flag | x35 | x39 | x25 | x38 | x24
+nsl,lr,E3-8,1,10,0.6,10,service | x22 | x28 | x32 | flag | x35 | x39 | x25 | x38 | x24
+nsl,lr,E3-8,1,10,0.8,10,service | x22 | x28 | x32 | flag | x35 | x39 | x25 | x38 | x24
+nsl,lr,E3-8,1,10,1.0,10,service | x22 | x28 | x32 | flag | x35 | x39 | x25 | x38 | x24
+nsl,svm,E3-2,0,5,0.4,5,service | x22 | x32 | flag | x25
+nsl,svm,E3-2,0,5,0.6,5,service | x22 | x32 | flag | x25
+nsl,svm,E3-2,0,5,0.8,5,service | x22 | x32 | flag | x25
+nsl,svm,E3-2,0,5,1.0,4,service | x22 | x32 | flag
+nsl,svm,E3-2,0,10,0.4,10,service | x22 | x32 | flag | x25 | x35 | x28 | x31 | x24 | x33
+nsl,svm,E3-2,0,10,0.6,10,service | x22 | x32 | flag | x25 | x35 | x28 | x31 | x24 | x33
+nsl,svm,E3-2,0,10,0.8,10,service | x22 | x32 | flag | x25 | x35 | x28 | x31 | x24 | x33
+nsl,svm,E3-2,0,10,1.0,9,service | x22 | x32 | flag | x25 | x35 | x28 | x31 | x24
+nsl,svm,E3-2,1,5,0.4,5,service | x22 | flag | x35 | x28
+nsl,svm,E3-2,1,5,0.6,5,service | x22 | flag | x35 | x28
+nsl,svm,E3-2,1,5,0.8,4,service | x22 | flag | x35
+nsl,svm,E3-2,1,5,1.0,4,service | x22 | flag | x35
+nsl,svm,E3-2,1,10,0.4,10,service | x22 | flag | x35 | x28 | x25 | x32 | x39 | x24 | x38
+nsl,svm,E3-2,1,10,0.6,10,service | x22 | flag | x35 | x28 | x25 | x32 | x39 | x24 | x38
+nsl,svm,E3-2,1,10,0.8,10,service | x22 | flag | x35 | x28 | x25 | x32 | x39 | x24 | x38
+nsl,svm,E3-2,1,10,1.0,8,service | x22 | flag | x35 | x28 | x25 | x32 | x39
+nsl,svm,E3-4,0,5,0.4,5,service | x22 | x32 | flag | x25
+nsl,svm,E3-4,0,5,0.6,5,service | x22 | x32 | flag | x25
+nsl,svm,E3-4,0,5,0.8,4,service | x22 | x32 | flag
+nsl,svm,E3-4,0,5,1.0,4,service | x22 | x32 | flag
+nsl,svm,E3-4,0,10,0.4,10,service | x22 | x32 | flag | x25 | x35 | x28 | x31 | x24 | x38
+nsl,svm,E3-4,0,10,0.6,10,service | x22 | x32 | flag | x25 | x35 | x28 | x31 | x24 | x38
+nsl,svm,E3-4,0,10,0.8,9,service | x22 | x32 | flag | x25 | x35 | x28 | x31 | x24
+nsl,svm,E3-4,0,10,1.0,9,service | x22 | x32 | flag | x25 | x35 | x28 | x31 | x24
+nsl,svm,E3-4,1,5,0.4,5,service | x22 | flag | x35 | x28
+nsl,svm,E3-4,1,5,0.6,5,service | x22 | flag | x35 | x28
+nsl,svm,E3-4,1,5,0.8,5,service | x22 | flag | x35 | x28
+nsl,svm,E3-4,1,5,1.0,4,service | x22 | flag | x35
+nsl,svm,E3-4,1,10,0.4,10,service | x22 | flag | x35 | x28 | x25 | x32 | x39 | x24 | x38
+nsl,svm,E3-4,1,10,0.6,10,service | x22 | flag | x35 | x28 | x25 | x32 | x39 | x24 | x38
+nsl,svm,E3-4,1,10,0.8,10,service | x22 | flag | x35 | x28 | x25 | x32 | x39 | x24 | x38
+nsl,svm,E3-4,1,10,1.0,8,service | x22 | flag | x35 | x28 | x25 | x32 | x39
+nsl,svm,E3-8,0,5,0.4,5,service | x22 | flag | x32 | x25
+nsl,svm,E3-8,0,5,0.6,4,service | x22 | flag | x32
+nsl,svm,E3-8,0,5,0.8,4,service | x22 | flag | x32
+nsl,svm,E3-8,0,5,1.0,4,service | x22 | flag | x32
+nsl,svm,E3-8,0,10,0.4,10,service | x22 | flag | x32 | x35 | x25 | x28 | x31 | x33 | x24
+nsl,svm,E3-8,0,10,0.6,10,service | x22 | flag | x32 | x35 | x25 | x28 | x31 | x33 | x24
+nsl,svm,E3-8,0,10,0.8,8,service | x22 | flag | x32 | x35 | x25 | x28 | x31
+nsl,svm,E3-8,0,10,1.0,8,service | x22 | flag | x32 | x35 | x25 | x28 | x31
+nsl,svm,E3-8,1,5,0.4,5,service | x22 | flag | x35 | x28
+nsl,svm,E3-8,1,5,0.6,5,service | x22 | flag | x35 | x28
+nsl,svm,E3-8,1,5,0.8,5,service | x22 | flag | x35 | x28
+nsl,svm,E3-8,1,5,1.0,4,service | x22 | flag | x35
+nsl,svm,E3-8,1,10,0.4,10,service | x22 | flag | x35 | x28 | x25 | x32 | x24 | x38 | x39
+nsl,svm,E3-8,1,10,0.6,10,service | x22 | flag | x35 | x28 | x25 | x32 | x24 | x38 | x39
+nsl,svm,E3-8,1,10,0.8,9,service | x22 | flag | x35 | x28 | x25 | x32 | x24 | x38
+nsl,svm,E3-8,1,10,1.0,8,service | x22 | flag | x35 | x28 | x25 | x32 | x24
+unsw,gbt,E3-2,0,5,0.4,5,sttl | smean | sbytes | synack | ct_srv_dst
+unsw,gbt,E3-2,0,5,0.6,5,sttl | smean | sbytes | synack | ct_srv_dst
+unsw,gbt,E3-2,0,5,0.8,4,sttl | smean | sbytes | synack
+unsw,gbt,E3-2,0,5,1.0,3,sttl | smean | synack
+unsw,gbt,E3-2,0,10,0.4,10,sttl | smean | sbytes | synack | ct_srv_dst | dbytes | ct_state_ttl | dmean | dload | sloss
+unsw,gbt,E3-2,0,10,0.6,10,sttl | smean | sbytes | synack | ct_srv_dst | dbytes | ct_state_ttl | dmean | dload | sloss
+unsw,gbt,E3-2,0,10,0.8,8,sttl | smean | sbytes | synack | ct_srv_dst | dbytes | ct_state_ttl | dmean
+unsw,gbt,E3-2,0,10,1.0,7,sttl | smean | sbytes | synack | ct_srv_dst | dbytes | ct_state_ttl
+unsw,gbt,E3-2,1,5,0.4,5,sttl | smean | sbytes | synack | ct_srv_dst
+unsw,gbt,E3-2,1,5,0.6,5,sttl | smean | sbytes | synack | ct_srv_dst
+unsw,gbt,E3-2,1,5,0.8,5,sttl | smean | sbytes | synack | ct_srv_dst
+unsw,gbt,E3-2,1,5,1.0,4,sttl | smean | synack | ct_srv_dst
+unsw,gbt,E3-2,1,10,0.4,10,sttl | sbytes | smean | synack | ct_srv_dst | dbytes | dmean | ct_srv_src | ct_dst_src_ltm | ct_dst_sport_ltm
+unsw,gbt,E3-2,1,10,0.6,10,sttl | sbytes | smean | synack | ct_srv_dst | dbytes | dmean | ct_srv_src | ct_dst_src_ltm | ct_dst_sport_ltm
+unsw,gbt,E3-2,1,10,0.8,7,sttl | sbytes | smean | synack | ct_srv_dst | dbytes | dmean
+unsw,gbt,E3-2,1,10,1.0,6,sttl | sbytes | smean | synack | ct_srv_dst | dbytes
+unsw,gbt,E3-4,0,5,0.4,5,sttl | sbytes | smean | synack | ct_srv_dst
+unsw,gbt,E3-4,0,5,0.6,4,sttl | sbytes | smean | synack
+unsw,gbt,E3-4,0,5,0.8,3,sttl | sbytes | smean
+unsw,gbt,E3-4,0,5,1.0,3,sttl | sbytes | smean
+unsw,gbt,E3-4,0,10,0.4,10,sttl | sbytes | smean | ct_srv_dst | synack | sloss | dmean | ct_state_ttl | dbytes | dpkts
+unsw,gbt,E3-4,0,10,0.6,10,sttl | sbytes | smean | ct_srv_dst | synack | sloss | dmean | ct_state_ttl | dbytes | dpkts
+unsw,gbt,E3-4,0,10,0.8,8,sttl | sbytes | smean | ct_srv_dst | synack | sloss | dmean | dbytes
+unsw,gbt,E3-4,0,10,1.0,5,sttl | sbytes | smean | ct_srv_dst | synack
+unsw,gbt,E3-4,1,5,0.4,5,sttl | sbytes | smean | ct_srv_dst | synack
+unsw,gbt,E3-4,1,5,0.6,5,sttl | sbytes | smean | ct_srv_dst | synack
+unsw,gbt,E3-4,1,5,0.8,5,sttl | sbytes | smean | ct_srv_dst | synack
+unsw,gbt,E3-4,1,5,1.0,4,sttl | sbytes | smean | ct_srv_dst
+unsw,gbt,E3-4,1,10,0.4,10,sttl | sbytes | smean | ct_srv_dst | synack | dbytes | ct_srv_src | sloss | dmean | tcprtt
+unsw,gbt,E3-4,1,10,0.6,10,sttl | sbytes | smean | ct_srv_dst | synack | dbytes | ct_srv_src | sloss | dmean | tcprtt
+unsw,gbt,E3-4,1,10,0.8,7,sttl | sbytes | smean | ct_srv_dst | synack | dbytes | ct_srv_src
+unsw,gbt,E3-4,1,10,1.0,5,sttl | sbytes | smean | ct_srv_dst | synack
+unsw,gbt,E3-8,0,5,0.4,5,sttl | smean | sloss | sbytes | synack
+unsw,gbt,E3-8,0,5,0.6,4,sttl | smean | sloss | sbytes
+unsw,gbt,E3-8,0,5,0.8,2,sttl | smean
+unsw,gbt,E3-8,0,5,1.0,2,sttl | smean
+unsw,gbt,E3-8,0,10,0.4,10,sttl | smean | sbytes | sloss | synack | ct_srv_dst | dbytes | dmean | ct_srv_src | tcprtt
+unsw,gbt,E3-8,0,10,0.6,8,sttl | smean | sbytes | sloss | synack | ct_srv_dst | dbytes | dmean
+unsw,gbt,E3-8,0,10,0.8,7,sttl | smean | sbytes | sloss | synack | ct_srv_dst | dbytes
+unsw,gbt,E3-8,0,10,1.0,5,sttl | smean | sbytes | synack | ct_srv_dst
+unsw,gbt,E3-8,1,5,0.4,5,sttl | smean | sloss | sbytes | ct_srv_dst
+unsw,gbt,E3-8,1,5,0.6,4,sttl | smean | sloss | sbytes
+unsw,gbt,E3-8,1,5,0.8,2,sttl | smean
+unsw,gbt,E3-8,1,5,1.0,2,sttl | smean
+unsw,gbt,E3-8,1,10,0.4,10,sttl | smean | sbytes | sloss | ct_srv_dst | synack | dbytes | ct_srv_src | ct_dst_sport_ltm | spkts
+unsw,gbt,E3-8,1,10,0.6,9,sttl | smean | sbytes | sloss | ct_srv_dst | synack | dbytes | ct_srv_src | ct_dst_sport_ltm
+unsw,gbt,E3-8,1,10,0.8,9,sttl | smean | sbytes | sloss | ct_srv_dst | synack | dbytes | ct_srv_src | ct_dst_sport_ltm
+unsw,gbt,E3-8,1,10,1.0,5,sttl | smean | sbytes | ct_srv_dst | synack
+unsw,lr,E3-2,0,5,0.4,5,ct_state_ttl | state | sttl | service | dttl
+unsw,lr,E3-2,0,5,0.6,5,ct_state_ttl | state | sttl | service | dttl
+unsw,lr,E3-2,0,5,0.8,5,ct_state_ttl | state | sttl | service | dttl
+unsw,lr,E3-2,0,5,1.0,5,ct_state_ttl | state | sttl | service | dttl
+unsw,lr,E3-2,0,10,0.4,10,ct_state_ttl | state | sttl | service | dttl | proto | swin | dload | dmean | dwin
+unsw,lr,E3-2,0,10,0.6,10,ct_state_ttl | state | sttl | service | dttl | proto | swin | dload | dmean | dwin
+unsw,lr,E3-2,0,10,0.8,10,ct_state_ttl | state | sttl | service | dttl | proto | swin | dload | dmean | dwin
+unsw,lr,E3-2,0,10,1.0,10,ct_state_ttl | state | sttl | service | dttl | proto | swin | dload | dmean | dwin
+unsw,lr,E3-2,1,5,0.4,5,dttl | service | sttl | state | proto
+unsw,lr,E3-2,1,5,0.6,5,dttl | service | sttl | state | proto
+unsw,lr,E3-2,1,5,0.8,5,dttl | service | sttl | state | proto
+unsw,lr,E3-2,1,5,1.0,5,dttl | service | sttl | state | proto
+unsw,lr,E3-2,1,10,0.4,10,dttl | service | sttl | state | proto | ct_state_ttl | swin | ct_dst_sport_ltm | ct_srv_dst | dwin
+unsw,lr,E3-2,1,10,0.6,10,dttl | service | sttl | state | proto | ct_state_ttl | swin | ct_dst_sport_ltm | ct_srv_dst | dwin
+unsw,lr,E3-2,1,10,0.8,10,dttl | service | sttl | state | proto | ct_state_ttl | swin | ct_dst_sport_ltm | ct_srv_dst | dwin
+unsw,lr,E3-2,1,10,1.0,10,dttl | service | sttl | state | proto | ct_state_ttl | swin | ct_dst_sport_ltm | ct_srv_dst | dwin
+unsw,lr,E3-4,0,5,0.4,5,ct_state_ttl | state | sttl | service | dttl
+unsw,lr,E3-4,0,5,0.6,5,ct_state_ttl | state | sttl | service | dttl
+unsw,lr,E3-4,0,5,0.8,5,ct_state_ttl | state | sttl | service | dttl
+unsw,lr,E3-4,0,5,1.0,5,ct_state_ttl | state | sttl | service | dttl
+unsw,lr,E3-4,0,10,0.4,10,ct_state_ttl | state | sttl | service | dttl | proto | swin | dload | dmean | dwin
+unsw,lr,E3-4,0,10,0.6,10,ct_state_ttl | state | sttl | service | dttl | proto | swin | dload | dmean | dwin
+unsw,lr,E3-4,0,10,0.8,10,ct_state_ttl | state | sttl | service | dttl | proto | swin | dload | dmean | dwin
+unsw,lr,E3-4,0,10,1.0,10,ct_state_ttl | state | sttl | service | dttl | proto | swin | dload | dmean | dwin
+unsw,lr,E3-4,1,5,0.4,5,dttl | service | sttl | state | proto
+unsw,lr,E3-4,1,5,0.6,5,dttl | service | sttl | state | proto
+unsw,lr,E3-4,1,5,0.8,5,dttl | service | sttl | state | proto
+unsw,lr,E3-4,1,5,1.0,5,dttl | service | sttl | state | proto
+unsw,lr,E3-4,1,10,0.4,10,dttl | service | sttl | state | proto | ct_state_ttl | swin | ct_dst_sport_ltm | ct_srv_dst | dwin
+unsw,lr,E3-4,1,10,0.6,10,dttl | service | sttl | state | proto | ct_state_ttl | swin | ct_dst_sport_ltm | ct_srv_dst | dwin
+unsw,lr,E3-4,1,10,0.8,9,dttl | service | sttl | state | proto | ct_state_ttl | swin | ct_dst_sport_ltm | ct_srv_dst
+unsw,lr,E3-4,1,10,1.0,9,dttl | service | sttl | state | proto | ct_state_ttl | swin | ct_dst_sport_ltm | ct_srv_dst
+unsw,lr,E3-8,0,5,0.4,5,state | ct_state_ttl | sttl | service | dttl
+unsw,lr,E3-8,0,5,0.6,5,state | ct_state_ttl | sttl | service | dttl
+unsw,lr,E3-8,0,5,0.8,5,state | ct_state_ttl | sttl | service | dttl
+unsw,lr,E3-8,0,5,1.0,5,state | ct_state_ttl | sttl | service | dttl
+unsw,lr,E3-8,0,10,0.4,10,state | ct_state_ttl | sttl | service | dttl | proto | swin | dload | dmean | dwin
+unsw,lr,E3-8,0,10,0.6,10,state | ct_state_ttl | sttl | service | dttl | proto | swin | dload | dmean | dwin
+unsw,lr,E3-8,0,10,0.8,10,state | ct_state_ttl | sttl | service | dttl | proto | swin | dload | dmean | dwin
+unsw,lr,E3-8,0,10,1.0,10,state | ct_state_ttl | sttl | service | dttl | proto | swin | dload | dmean | dwin
+unsw,lr,E3-8,1,5,0.4,5,dttl | service | sttl | state | proto
+unsw,lr,E3-8,1,5,0.6,5,dttl | service | sttl | state | proto
+unsw,lr,E3-8,1,5,0.8,5,dttl | service | sttl | state | proto
+unsw,lr,E3-8,1,5,1.0,5,dttl | service | sttl | state | proto
+unsw,lr,E3-8,1,10,0.4,10,dttl | service | sttl | state | proto | ct_state_ttl | swin | ct_dst_sport_ltm | ct_srv_dst | dwin
+unsw,lr,E3-8,1,10,0.6,10,dttl | service | sttl | state | proto | ct_state_ttl | swin | ct_dst_sport_ltm | ct_srv_dst | dwin
+unsw,lr,E3-8,1,10,0.8,9,dttl | service | sttl | state | proto | ct_state_ttl | swin | ct_dst_sport_ltm | ct_srv_dst
+unsw,lr,E3-8,1,10,1.0,9,dttl | service | sttl | state | proto | ct_state_ttl | swin | ct_dst_sport_ltm | ct_srv_dst
+unsw,svm,E3-2,0,5,0.4,5,state | dttl | ct_state_ttl | proto | swin
+unsw,svm,E3-2,0,5,0.6,5,state | dttl | ct_state_ttl | proto | swin
+unsw,svm,E3-2,0,5,0.8,5,state | dttl | ct_state_ttl | proto | swin
+unsw,svm,E3-2,0,5,1.0,5,state | dttl | ct_state_ttl | proto | swin
+unsw,svm,E3-2,0,10,0.4,10,state | dttl | ct_state_ttl | proto | swin | service | sttl | dwin | dload | is_sm_ips_ports
+unsw,svm,E3-2,0,10,0.6,10,state | dttl | ct_state_ttl | proto | swin | service | sttl | dwin | dload | is_sm_ips_ports
+unsw,svm,E3-2,0,10,0.8,10,state | dttl | ct_state_ttl | proto | swin | service | sttl | dwin | dload | is_sm_ips_ports
+unsw,svm,E3-2,0,10,1.0,10,state | dttl | ct_state_ttl | proto | swin | service | sttl | dwin | dload | is_sm_ips_ports
+unsw,svm,E3-2,1,5,0.4,5,dttl | proto | state | service | swin
+unsw,svm,E3-2,1,5,0.6,5,dttl | proto | state | service | swin
+unsw,svm,E3-2,1,5,0.8,5,dttl | proto | state | service | swin
+unsw,svm,E3-2,1,5,1.0,5,dttl | proto | state | service | swin
+unsw,svm,E3-2,1,10,0.4,10,dttl | proto | state | service | swin | ct_state_ttl | dwin | sttl | ct_srv_dst | ct_srv_src
+unsw,svm,E3-2,1,10,0.6,10,dttl | proto | state | service | swin | ct_state_ttl | dwin | sttl | ct_srv_dst | ct_srv_src
+unsw,svm,E3-2,1,10,0.8,9,dttl | proto | state | service | swin | ct_state_ttl | dwin | sttl | ct_srv_dst
+unsw,svm,E3-2,1,10,1.0,9,dttl | proto | state | service | swin | ct_state_ttl | dwin | sttl | ct_srv_dst
+unsw,svm,E3-4,0,5,0.4,5,state | dttl | proto | ct_state_ttl | swin
+unsw,svm,E3-4,0,5,0.6,5,state | dttl | proto | ct_state_ttl | swin
+unsw,svm,E3-4,0,5,0.8,5,state | dttl | proto | ct_state_ttl | swin
+unsw,svm,E3-4,0,5,1.0,5,state | dttl | proto | ct_state_ttl | swin
+unsw,svm,E3-4,0,10,0.4,10,state | dttl | proto | ct_state_ttl | swin | service | sttl | dwin | dload | is_sm_ips_ports
+unsw,svm,E3-4,0,10,0.6,10,state | dttl | proto | ct_state_ttl | swin | service | sttl | dwin | dload | is_sm_ips_ports
+unsw,svm,E3-4,0,10,0.8,10,state | dttl | proto | ct_state_ttl | swin | service | sttl | dwin | dload | is_sm_ips_ports
+unsw,svm,E3-4,0,10,1.0,10,state | dttl | proto | ct_state_ttl | swin | service | sttl | dwin | dload | is_sm_ips_ports
+unsw,svm,E3-4,1,5,0.4,5,dttl | proto | service | state | swin
+unsw,svm,E3-4,1,5,0.6,5,dttl | proto | service | state | swin
+unsw,svm,E3-4,1,5,0.8,5,dttl | proto | service | state | swin
+unsw,svm,E3-4,1,5,1.0,5,dttl | proto | service | state | swin
+unsw,svm,E3-4,1,10,0.4,10,dttl | proto | service | state | swin | sttl | ct_state_ttl | dwin | ct_srv_dst | ct_srv_src
+unsw,svm,E3-4,1,10,0.6,10,dttl | proto | service | state | swin | sttl | ct_state_ttl | dwin | ct_srv_dst | ct_srv_src
+unsw,svm,E3-4,1,10,0.8,10,dttl | proto | service | state | swin | sttl | ct_state_ttl | dwin | ct_srv_dst | ct_srv_src
+unsw,svm,E3-4,1,10,1.0,9,dttl | proto | service | state | swin | sttl | ct_state_ttl | dwin | ct_srv_dst
+unsw,svm,E3-8,0,5,0.4,5,state | ct_state_ttl | dttl | proto | swin
+unsw,svm,E3-8,0,5,0.6,5,state | ct_state_ttl | dttl | proto | swin
+unsw,svm,E3-8,0,5,0.8,5,state | ct_state_ttl | dttl | proto | swin
+unsw,svm,E3-8,0,5,1.0,5,state | ct_state_ttl | dttl | proto | swin
+unsw,svm,E3-8,0,10,0.4,10,state | ct_state_ttl | dttl | proto | swin | service | sttl | dwin | dload | is_sm_ips_ports
+unsw,svm,E3-8,0,10,0.6,10,state | ct_state_ttl | dttl | proto | swin | service | sttl | dwin | dload | is_sm_ips_ports
+unsw,svm,E3-8,0,10,0.8,10,state | ct_state_ttl | dttl | proto | swin | service | sttl | dwin | dload | is_sm_ips_ports
+unsw,svm,E3-8,0,10,1.0,9,state | ct_state_ttl | dttl | proto | swin | service | sttl | dwin | dload
+unsw,svm,E3-8,1,5,0.4,5,dttl | proto | state | service | swin
+unsw,svm,E3-8,1,5,0.6,5,dttl | proto | state | service | swin
+unsw,svm,E3-8,1,5,0.8,5,dttl | proto | state | service | swin
+unsw,svm,E3-8,1,5,1.0,5,dttl | proto | state | service | swin
+unsw,svm,E3-8,1,10,0.4,10,dttl | proto | state | service | swin | ct_state_ttl | dwin | sttl | ct_srv_dst | dload
+unsw,svm,E3-8,1,10,0.6,9,dttl | proto | state | service | swin | ct_state_ttl | dwin | sttl | ct_srv_dst
+unsw,svm,E3-8,1,10,0.8,9,dttl | proto | state | service | swin | ct_state_ttl | dwin | sttl | ct_srv_dst
+unsw,svm,E3-8,1,10,1.0,9,dttl | proto | state | service | swin | ct_state_ttl | dwin | sttl | ct_srv_dst
